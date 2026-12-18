@@ -1,0 +1,10 @@
+# InverseSEM (Challenge 3.23) — Pinned Runtime Dependencies
+# Verified on Python 3.11+ (Linux CUDA 12.4 RTX 4090, macOS Apple Silicon MPS, and CPU).
+# For CUDA 12.4 GPU acceleration, install torch from the PyTorch CUDA wheel index:
+#   pip install torch==2.6.0 --index-url https://download.pytorch.org/whl/cu124
+numpy==2.4.6
+scipy==1.17.1
+torch==2.6.0
+opencv-python-headless==5.1.0.95
+scikit-image==0.26.0
+Pillow==13.0.0

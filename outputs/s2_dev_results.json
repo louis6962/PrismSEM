@@ -1,0 +1,288 @@
+{
+  "solution": "s2_surface.py",
+  "backend": "edmore",
+  "seeds": [
+    3,
+    7,
+    12
+  ],
+  "s2_mean_score": 0.13033321260947117,
+  "baseline_s2_mean_score": 0.0067713427352227885,
+  "gain_vs_baseline": 19.247764838650276,
+  "paired_delta_vs_baseline": 0.12356186987424839,
+  "s3_mean_score": null,
+  "tasks": {
+    "S2-a": {
+      "task": "S2-a",
+      "backend": "edmore",
+      "seeds": [
+        3,
+        7,
+        12
+      ],
+      "score": 0.2670858071622764,
+      "mean_score": 0.2670858071622764,
+      "seed_scores": [
+        0.22508956274966865,
+        0.09170832362342904,
+        0.4844595351137316
+      ],
+      "paired_delta_vs_baseline": 0.25091590109908984,
+      "time_s": 21.439895336493944,
+      "instrument_s": 21.439895336493944,
+      "wall_s": 104.20543336868286,
+      "results": [
+        {
+          "task": "S2-a",
+          "seed": 3,
+          "backend": "edmore",
+          "port": 8300,
+          "score": 0.22508956274966865,
+          "wall_s": 106.30090570449829,
+          "instrument_s": 22.46263076679989,
+          "in_focus_fraction": 1.0,
+          "height_rms_nm": 328.2354430345918,
+          "time_s": 22.46263076679989,
+          "aperture_um": 20.0,
+          "variant": "default"
+        },
+        {
+          "task": "S2-a",
+          "seed": 7,
+          "backend": "edmore",
+          "port": 8320,
+          "score": 0.09170832362342904,
+          "wall_s": 110.39320588111877,
+          "instrument_s": 20.478952365109066,
+          "in_focus_fraction": 1.0,
+          "height_rms_nm": 954.4243859299997,
+          "time_s": 20.478952365109066,
+          "aperture_um": 20.0,
+          "variant": "default"
+        },
+        {
+          "task": "S2-a",
+          "seed": 12,
+          "backend": "edmore",
+          "port": 8340,
+          "score": 0.4844595351137316,
+          "wall_s": 95.92218852043152,
+          "instrument_s": 21.37810287757287,
+          "in_focus_fraction": 1.0,
+          "height_rms_nm": 99.31399653577247,
+          "time_s": 21.37810287757287,
+          "aperture_um": 20.0,
+          "variant": "default"
+        }
+      ],
+      "in_focus": 1.0,
+      "in_focus_fraction": 1.0,
+      "height_rms_nm": 460.6579418334547,
+      "aperture_um": 20.0
+    },
+    "S2-b": {
+      "task": "S2-b",
+      "backend": "edmore",
+      "seeds": [
+        3,
+        7,
+        12
+      ],
+      "score": 0.19865002519350253,
+      "mean_score": 0.19865002519350253,
+      "seed_scores": [
+        0.31346469152746054,
+        0.049527402167621914,
+        0.23295798188542513
+      ],
+      "paired_delta_vs_baseline": 0.19255172047246524,
+      "time_s": 34.204880218223856,
+      "instrument_s": 34.204880218223856,
+      "wall_s": 114.94588120778401,
+      "results": [
+        {
+          "task": "S2-b",
+          "seed": 3,
+          "backend": "edmore",
+          "port": 8360,
+          "score": 0.31346469152746054,
+          "wall_s": 87.35402417182922,
+          "instrument_s": 20.73152169727301,
+          "in_focus_fraction": 1.0,
+          "height_rms_nm": 208.36055669249706,
+          "time_s": 20.73152169727301,
+          "aperture_um": 20.0,
+          "variant": "default"
+        },
+        {
+          "task": "S2-b",
+          "seed": 7,
+          "backend": "edmore",
+          "port": 8360,
+          "score": 0.049527402167621914,
+          "wall_s": 161.0141944885254,
+          "instrument_s": 44.08690214026777,
+          "in_focus_fraction": 0.9940541585286459,
+          "height_rms_nm": 1769.6972120630242,
+          "time_s": 44.08690214026777,
+          "aperture_um": 20.0,
+          "variant": "default"
+        },
+        {
+          "task": "S2-b",
+          "seed": 12,
+          "backend": "edmore",
+          "port": 8340,
+          "score": 0.23295798188542513,
+          "wall_s": 96.46942496299744,
+          "instrument_s": 37.7962168171308,
+          "in_focus_fraction": 1.0,
+          "height_rms_nm": 303.82361867601696,
+          "time_s": 37.7962168171308,
+          "aperture_um": 20.0,
+          "variant": "default"
+        }
+      ],
+      "in_focus": 0.998018052842882,
+      "in_focus_fraction": 0.998018052842882,
+      "height_rms_nm": 760.6271291438461,
+      "aperture_um": 20.0
+    },
+    "S2-c": {
+      "task": "S2-c",
+      "backend": "edmore",
+      "seeds": [
+        3,
+        7,
+        12
+      ],
+      "score": 0.020140558725857304,
+      "mean_score": 0.020140558725857304,
+      "seed_scores": [
+        0.021794868725468385,
+        0.018493567527755966,
+        0.02013323992434756
+      ],
+      "paired_delta_vs_baseline": 0.01622785240498816,
+      "time_s": 24.111078266307107,
+      "instrument_s": 24.111078266307107,
+      "wall_s": 218.31596676508585,
+      "results": [
+        {
+          "task": "S2-c",
+          "seed": 3,
+          "backend": "edmore",
+          "port": 8700,
+          "score": 0.021794868725468385,
+          "wall_s": 220.2986660003662,
+          "instrument_s": 24.280417128408345,
+          "in_focus_fraction": 1.0,
+          "height_rms_nm": 4309.783630302612,
+          "time_s": 24.280417128408345,
+          "aperture_um": 20.0,
+          "variant": "default"
+        },
+        {
+          "task": "S2-c",
+          "seed": 7,
+          "backend": "edmore",
+          "port": 8720,
+          "score": 0.018493567527755966,
+          "wall_s": 213.59544706344604,
+          "instrument_s": 23.377547665441426,
+          "in_focus_fraction": 1.0,
+          "height_rms_nm": 5104.50460110518,
+          "time_s": 23.377547665441426,
+          "aperture_um": 20.0,
+          "variant": "default"
+        },
+        {
+          "task": "S2-c",
+          "seed": 12,
+          "backend": "edmore",
+          "port": 8740,
+          "score": 0.02013323992434756,
+          "wall_s": 221.0537872314453,
+          "instrument_s": 24.675270005071553,
+          "in_focus_fraction": 1.0,
+          "height_rms_nm": 4670.71275248768,
+          "time_s": 24.675270005071553,
+          "aperture_um": 20.0,
+          "variant": "default"
+        }
+      ],
+      "in_focus": 1.0,
+      "in_focus_fraction": 1.0,
+      "height_rms_nm": 4695.000327965157,
+      "aperture_um": 20.0
+    },
+    "S2-d": {
+      "task": "S2-d",
+      "backend": "edmore",
+      "seeds": [
+        3,
+        7,
+        12
+      ],
+      "score": 0.035456459356248436,
+      "mean_score": 0.035456459356248436,
+      "seed_scores": [
+        0.04420613503302244,
+        0.02831790788836356,
+        0.03384533514735931
+      ],
+      "paired_delta_vs_baseline": 0.034552005520450256,
+      "time_s": 14.61555697221896,
+      "instrument_s": 14.61555697221896,
+      "wall_s": 94.3474051952362,
+      "results": [
+        {
+          "task": "S2-d",
+          "seed": 3,
+          "backend": "edmore",
+          "port": 8720,
+          "score": 0.04420613503302244,
+          "wall_s": 93.93747878074646,
+          "instrument_s": 15.683142599456914,
+          "in_focus_fraction": 1.0,
+          "height_rms_nm": 2104.506794249424,
+          "time_s": 15.683142599456914,
+          "aperture_um": 20.0,
+          "variant": "default"
+        },
+        {
+          "task": "S2-d",
+          "seed": 7,
+          "backend": "edmore",
+          "port": 8700,
+          "score": 0.02831790788836356,
+          "wall_s": 92.51562786102295,
+          "instrument_s": 14.20137732922376,
+          "in_focus_fraction": 1.0,
+          "height_rms_nm": 3349.6838826406142,
+          "time_s": 14.20137732922376,
+          "aperture_um": 20.0,
+          "variant": "default"
+        },
+        {
+          "task": "S2-d",
+          "seed": 12,
+          "backend": "edmore",
+          "port": 8740,
+          "score": 0.03384533514735931,
+          "wall_s": 96.58910894393921,
+          "instrument_s": 13.962150987976202,
+          "in_focus_fraction": 1.0,
+          "height_rms_nm": 2787.4257983280213,
+          "time_s": 13.962150987976202,
+          "aperture_um": 20.0,
+          "variant": "default"
+        }
+      ],
+      "in_focus": 1.0,
+      "in_focus_fraction": 1.0,
+      "height_rms_nm": 2747.205491739353,
+      "aperture_um": 20.0
+    }
+  }
+}

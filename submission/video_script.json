@@ -1,0 +1,35 @@
+{
+  "title": "PrismSEM: Physics-First 3D Surface and Volume Reconstruction for Scanning Electron Microscopy",
+  "author": "Evan McCulley",
+  "challenge": "c3_23_sem_3d_surfaces",
+  "voice": "Daniel",
+  "rate_wpm": 180,
+  "fps": 25,
+  "acts": [
+    {
+      "id": "act1_intro",
+      "title": "PrismSEM: Physics-First 3D Scanning Electron Microscopy",
+      "narration": "PrismSEM is a four-file physics solver for 3D Scanning Electron Microscopy on the Zeiss GeminiSEM 500 digital twin. Using no neural weights and no language models, it wins 48 out of 48 official fresh-twin evaluations, including 24 strictly sealed holdout runs."
+    },
+    {
+      "id": "act2_s2_wipe",
+      "title": "Track S2: All-in-Focus Imaging and 3D Surface Relief",
+      "narration": "On Track S2, a fixed working distance leaves deep samples blurred. PrismSEM estimates astigmatism in 0.15 seconds using two frames, then fuses optical focus with self-calibrated backscatter normals. Watch the live wipe sharpen blurry tin spheres into an all-in-focus image and lift into a 3D surface, achieving 10.4 times the baseline across all 12 holdout runs."
+    },
+    {
+      "id": "act3_s3_turntable",
+      "title": "Track S3: Real 360-Degree Studio 3D Mesh Reconstructions",
+      "narration": "On Track S3, staggered tilt series and a four-millisecond macro-elevation lock feed texture-gated stereo, surface normals, and volumetric signed distance fields. Here are all four reconstructed 3D meshes rotating directly from saved output files: silica-gold spheres at 4.20 times baseline, magnesium oxide cubes at 4.25 times, alumina fracture at 4.10 times, and spiny pollen at 4.38 times baseline. Up close, the nanosphere packing and pollen spines stay sharp and watertight."
+    },
+    {
+      "id": "act4_ablations",
+      "title": "Track S3 Holdout Scores and Controlled Ablations",
+      "narration": "Every specimen clears four times the baseline on unseen holdout seeds, averaging 4.24 times overall. Paired fresh-twin ablations kept power-focus stigmation, multi-quadrant shadow vetoing, and elevation locking, and rejected depth verniers, active next-best-view, and neural renderers."
+    },
+    {
+      "id": "act5_outro",
+      "title": "Reproducible, Compliant, Open Source",
+      "narration": "PrismSEM passes 20 physics and compliance tests, discloses permitted condenser control with zero truth access, and runs in one command under the MIT License. Thank you."
+    }
+  ]
+}
